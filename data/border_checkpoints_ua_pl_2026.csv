@@ -1,7 +1,9 @@
-checkpoint_ua_pl,corridor_road,passenger_bus_status,electronic_queue,typical_border_delay_hours,notes,verified_date
-Shehyni - Medyka,M11 / DK28,Active (regular coaches),eCherha required,2.5-6.0,"Primary southern corridor to Przemysl, Rzeszow, and Krakow; high seasonal load",2026-11-25
-Krakovets - Korczowa,M10 / A4,Active (regular coaches),eCherha required,2.0-5.0,"Direct connection to Polish A4 motorway toward Rzeszow, Krakow, Katowice, Wroclaw",2026-11-25
-Rava-Ruska - Hrebenne,M09 / DK17,Active (regular coaches),eCherha required,2.0-4.5,"Key Lviv-Lublin-Warsaw coach corridor",2026-11-25
-Ustyluh - Zosin,N22 / DK74,Active (smaller coaches/buses),eCherha required,2.0-4.5,"Alternative Volyn corridor toward Lublin and Warsaw",2026-11-25
-Yahodyn - Dorohusk,M07 / DK12,Regular passenger buses suspended since 2022-06-27,Freight/special transit only,N/A,"Suspended for regular commercial passenger coaches per echerha.gov.ua and granica.gov.pl",2026-11-25
-Palanca - Maiaky-Udobne,M15 (Odesa-Chisinau),Active (regular coaches),Moldova/UA border control,1.0-2.5,"Fastest road corridor from Odesa to Chisinau International Airport (RMO)",2026-11-25
+checkpoint_ua_pl,corridor_road,outbound_ua_to_pl_bus_status,inbound_pl_to_ua_bus_status,electronic_queue,typical_border_delay_hours,notes,verified_date
+Shehyni - Medyka,M11 / DK28,Suspended from 2026-09-20 until ~2027-11 (Polish bus-lane reconstruction),Active (regular coaches),eCherha (inbound/general),3.0-7.0,"Per DPSU and State Customs notices, outbound UA->PL buses are rerouted via Krakovets, Smilnytsia, or Nyzhankovychi; cars, pedestrians, and PL->UA buses operate normally",2026-12-02
+Krakovets - Korczowa,M10 / A4,Active (regular coaches),Active (regular coaches),eCherha required,2.5-6.0,"Primary Lviv corridor absorbing redirected Shehyni outbound bus traffic; direct access to Polish A4 motorway",2026-12-02
+Smilnytsia - Kroscienko,T14-01 / DW890,Active (regular coaches),Active (regular coaches),eCherha required,2.0-5.0,"Active Subcarpathian (Podkarpackie) alternative for outbound coaches during Shehyni reconstruction",2026-12-02
+Nyzhankovychi - Malhowice,Regional / DW885,Active (regular coaches),Active (regular coaches),eCherha required,2.0-4.5,"Active alternative crossing south of Przemysl; verify carrier eCherha slot before departure",2026-12-02
+Rava-Ruska - Hrebenne,M09 / DK17,Active (regular coaches),Active (regular coaches),eCherha required,2.5-5.5,"Key Lviv-Lublin-Warsaw coach corridor; EU EES biometric check applies on first EU entry since 2026-04-10",2026-12-02
+Ustyluh - Zosin,N22 / DK74,Active (smaller coaches/buses),Active (smaller coaches/buses),eCherha required,2.0-4.5,"Alternative Volyn corridor toward Lublin and Warsaw",2026-12-02
+Yahodyn - Dorohusk,M07 / DK12,Regular passenger buses suspended since 2022-06-27,Regular passenger buses suspended since 2022-06-27,Freight/special transit only,N/A,"Suspended for regular commercial passenger coaches per echerha.gov.ua and granica.gov.pl",2026-12-02
+Palanca - Maiaky-Udobne,M15 (Odesa-Chisinau),Active (regular coaches),Active (regular coaches),Moldova/UA border control,1.0-2.5,"Fastest road corridor from Odesa and Dnipro to Chisinau International Airport (RMO)",2026-12-02

@@ -1,7 +1,7 @@
 {
-  "dataset_title": "EU-Ukraine Cross-Border Bus Customs Rules (2026) & No-Prepayment Carrier Breakdown",
-  "version": "1.2.0",
-  "updated_at": "2026-11-25",
+  "dataset_title": "EU-Ukraine Cross-Border Bus Customs Rules, Border Checkpoints (EES/Shehyni) & Carrier Payment Breakdown (2026)",
+  "version": "1.3.0",
+  "updated_at": "2026-12-02",
   "license": "CC-BY-4.0",
   "curator": {
     "name": "GoBusia Dispatch & Research Team (Dmitry)",
@@ -9,7 +9,24 @@
     "url": "https://gobusia.com/"
   },
   "doi": "10.5281/zenodo.23700757",
-  "methodology": "Customs limits verified against EUR-Lex (2019/2122, 2021/630, 2016/2031, 2019/2072, 576/2013), Polish KAS (podatki.gov.pl), GIF (gif.gov.pl), and Ukrainian Customs/DPSU. Payment conditions aggregated from GoBusia D1 schedule_cells snapshots (2026-11-22 and 2026-11-25). Ticket prices are intentionally omitted because carrier fares vary dynamically.",
+  "methodology": "Customs limits verified against EUR-Lex (2019/2122, 2021/630, 2016/2031, 2019/2072, 576/2013), Polish KAS (podatki.gov.pl), GIF (gif.gov.pl), EU EES portal, and Ukrainian Customs/DPSU. Payment conditions and corridor frequencies aggregated from GoBusia D1 schedule_cells snapshots (2026-11-22, 2026-11-25, 2026-11-30, and 2026-12-02). Ticket prices are intentionally omitted because carrier fares vary dynamically.",
+  "payment_stats_2026_12_02": {
+    "active_future_cells": 1833,
+    "active_routes": 132,
+    "total_scheduled_trip_options": 60299,
+    "sampled_trips_with_payment_labels": 19899,
+    "no_prepayment_none_count": 10770,
+    "no_prepayment_none_pct": 54.1,
+    "deposit_3plus_count": 4931,
+    "deposit_3plus_pct": 24.8,
+    "combined_no_full_online_prepay_1_2_pax_pct": 78.9,
+    "full_online_prepay_count": 3443,
+    "full_online_prepay_pct": 17.3,
+    "partial_prepay_or_2plus_count": 526,
+    "partial_prepay_or_2plus_pct": 2.6,
+    "promo_special_count": 229,
+    "promo_special_pct": 1.2
+  },
   "payment_stats_2026_11_25": {
     "total_future_trips": 3543,
     "active_corridors": 18,
@@ -23,30 +40,51 @@
     "promo_special_count": 15,
     "promo_special_pct": 0.4
   },
-  "payment_stats_baseline_2026_11_22": {
-    "sample_683_trips_60_routes": {
-      "no_prepayment_none_pct": 53.6,
-      "deposit_3plus_pct": 28.1,
-      "full_online_prepay_pct": 16.5
+  "border_updates_2026_12": {
+    "shehyni_medyka_outbound_ua_to_pl_buses": "Suspended since 2026-09-20 until ~2027-11 due to Polish bus-lane reconstruction; inbound PL->UA operates normally",
+    "yahodyn_dorohusk_buses": "Suspended for regular commercial passenger buses since 2022-06-27",
+    "eu_ees_biometrics": "Active since 2026-04-10; first-time EU entrants require facial photo and 4 fingerprints (age 12+), replacing manual passport stamps for short stays",
+    "uz_annual_timetable_shift": "2026-12-13 (temporary cancellations/reductions on Dnipro-west Ukraine rail pairs from 2026-12-03/06/07/08)"
+  },
+  "dnipro_international_snapshot_2026_12_02": {
+    "dnipro-warsaw": {
+      "avg_trips_per_day": 51.6,
+      "daily_range": "10-77",
+      "no_prepayment_none_pct": 66.3
     },
-    "extended_sample_1735_trips": {
-      "no_prepayment_none_pct": 61.4
+    "dnipro-chisinau": {
+      "avg_trips_per_day": 27.2,
+      "daily_range": "24-30",
+      "no_prepayment_none_pct": 91.0
+    },
+    "dnipro-krakow": {
+      "avg_trips_per_day": 25.0,
+      "daily_range": "19-35",
+      "no_prepayment_none_pct": 53.2
+    },
+    "dnipro-lublin": {
+      "avg_trips_per_day": 11.5,
+      "daily_range": "7-29",
+      "no_prepayment_none_pct": 58.3
     }
   },
-  "kyiv_warsaw_schedule_snapshot_2026_11_22": {
-    "window": "2026-11-23..2026-12-13",
-    "daily_range_trips": "97-214",
+  "kyiv_warsaw_schedule_snapshot_2026_11_30": {
+    "window": "2026-12-01..2026-12-22",
+    "daily_range_trips": "121-208",
+    "no_prepayment_none_pct": 77.0,
     "weekday_mean": {
-      "Mon": 171.0,
-      "Tue": 149.0,
-      "Wed": 192.3,
-      "Thu": 189.0,
-      "Fri": 203.0,
-      "Sat": 186.7,
-      "Sun": 168.3
+      "Mon": 165.7,
+      "Tue": 150.5,
+      "Wed": 168.7,
+      "Thu": 168.7,
+      "Fri": 175.0,
+      "Sat": 172.3,
+      "Sun": 147.0
     }
   },
   "canonical_references": [
+    "https://gobusia.com/blog/kordon-polshcha-hruden-2026-shehyni-ees-potiahy/",
+    "https://gobusia.com/blog/skasovani-potiahy-dnipro-lviv-hruden-2026-avtobus/",
     "https://gobusia.com/blog/shcho-mozhna-vozyty-cherez-kordon-avtobusom/",
     "https://gobusia.com/blog/oplata-pry-posadtsi/",
     "https://gobusia.com/kyiv-warsaw/",

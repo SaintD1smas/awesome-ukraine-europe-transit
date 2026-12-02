@@ -1,13 +1,13 @@
 # Awesome Ukraine - Europe Cross-Border Transit Directory
 
-> Structured open-source reference for international coach corridors, EU/Poland land-border customs limits, passenger checkpoints, and carrier prepayment conditions between Ukraine and Central Europe.
+> Structured open-source reference for international coach corridors, EU/Poland land-border customs limits, passenger checkpoints (including Shehyni outbound reconstruction and EU EES biometrics), and carrier prepayment conditions between Ukraine and Central Europe.
 
 [![Transit Platform](https://img.shields.io/badge/Live_Timetables-GoBusia.com-blue)](https://gobusia.com/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23700757.svg)](https://doi.org/10.5281/zenodo.23700757)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2421--7423-green.svg)](https://orcid.org/0009-0003-2421-7423)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-11-25`).
+With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-02`, `v1.3.0`).
 
 ## Open Data Files (CSV & JSON)
 
@@ -16,15 +16,37 @@ All tabular datasets are published under CC-BY-4.0 and mirrored on [Hugging Face
 | File | Scope | Primary Sources |
 |---|---|---|
 | [`data/eu_ukraine_bus_customs_rules_2026.csv`](./data/eu_ukraine_bus_customs_rules_2026.csv) | Food, tobacco, vapes, alcohol, medications, cash, pets (C1-C4, C6) | EUR-Lex 2019/2122, 2019/2072, 576/2013; Polish KAS (`podatki.gov.pl`); GIF |
-| [`data/border_checkpoints_ua_pl_2026.csv`](./data/border_checkpoints_ua_pl_2026.csv) | Active UA-PL and UA-MD coach checkpoints & eCherha queue rules | `echerha.gov.ua`, `granica.gov.pl`, `dpsu.gov.ua` |
-| [`data/carrier_payment_conditions_2026.csv`](./data/carrier_payment_conditions_2026.csv) | Prepayment vs cash-at-boarding shares (`3,543` trips, `2026-11-25`) | GoBusia D1 `schedule_cells` snapshots |
-| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics & canonical references | Aggregated JSON export (`2026-11-25`) |
+| [`data/border_checkpoints_ua_pl_2026.csv`](./data/border_checkpoints_ua_pl_2026.csv) | Active & restricted UA-PL/UA-MD coach checkpoints (`2026-12-02`), Shehyni outbound suspension, eCherha rules | `echerha.gov.ua`, `granica.gov.pl`, `dpsu.gov.ua`, `customs.gov.ua` |
+| [`data/carrier_payment_conditions_2026.csv`](./data/carrier_payment_conditions_2026.csv) | Network-wide prepayment vs cash-at-boarding shares (`19,899` sampled trips across `132` routes, `2026-12-02` + Nov baselines) | GoBusia D1 `schedule_cells` snapshots |
+| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 border/rail notes & canonical references | Aggregated JSON export (`2026-12-02`) |
+
+---
+
+## December 2026 Border Checkpoints & EU EES Biometrics
+
+All regular commercial coaches crossing from Ukraine to Poland operate under the electronic border queue (**eCherha**). Note two major operational constraints active in December 2026:
+
+1. **Shehyni - Medyka outbound coach suspension:** Per Ukrainian State Border Guard Service (`dpsu.gov.ua`) and State Customs (`customs.gov.ua`), regular outbound coach exits from Ukraine to Poland through **Shehyni - Medyka** have been suspended since **2026-09-20** until approximately **November 2027** due to bus-lane reconstruction on the Polish side. Inbound coaches (Poland -> Ukraine), passenger cars, and pedestrians still cross normally.
+2. **EU Entry/Exit System (EES) biometrics:** Operational at EU external land borders since **2026-04-10**. Paper stamps for short stays are replaced by digital records; first-time entrants aged 12+ complete a facial photo and 4 fingerprint scans, adding coach dwell time during initial border crossings.
+
+| Checkpoint (UA / PL or MD) | Road Corridor | Outbound (UA -> PL/MD) Bus | Inbound (PL/MD -> UA) Bus | Typical Buffer | Notes |
+|---|---|---|---|---|---|
+| **Shehyni - Medyka** | M11 / DK28 | **Suspended until ~2027-11** | Active | `3.0 - 7.0 hrs` | Polish bus-lane reconstruction (`2026-09-20` start); outbound coaches rerouted |
+| **Krakovets - Korczowa** | M10 / A4 | Active | Active | `2.5 - 6.0 hrs` | Primary Lviv corridor absorbing redirected Shehyni traffic; direct Polish A4 access |
+| **Smilnytsia - Kroscienko** | T14-01 / DW890 | Active | Active | `2.0 - 5.0 hrs` | Subcarpathian (Podkarpackie) alternative crossing |
+| **Nyzhankovychi - Malhowice** | Regional / DW885 | Active | Active | `2.0 - 4.5 hrs` | Alternative south of Przemysl; confirm carrier eCherha slot |
+| **Rava-Ruska - Hrebenne** | M09 / DK17 | Active | Active | `2.5 - 5.5 hrs` | Key Lviv-Lublin-Warsaw coach crossing |
+| **Ustyluh - Zosin** | N22 / DK74 | Active | Active | `2.0 - 4.5 hrs` | Alternative Volyn route toward Lublin and Warsaw |
+| **Yahodyn - Dorohusk** | M07 / DK12 | **Suspended since 2022-06-27** | **Suspended** | N/A | Freight/special transit only (`echerha.gov.ua` / `granica.gov.pl`) |
+| **Palanca - Maiaky-Udobne** | M15 | Active (UA-MD) | Active | `1.0 - 2.5 hrs` | Fastest road link from Odesa and Dnipro to Chisinau Airport (RMO) |
+
+Detailed Ukrainian-language overview: [Poland Border in December 2026: Shehyni, EES & Rail Changes](https://gobusia.com/blog/kordon-polshcha-hruden-2026-shehyni-ees-potiahy/).
 
 ---
 
 ## EU & Poland Land-Border Customs Rules for Bus Passengers (2026)
 
-Land-border coach rules differ sharply from air-travel allowances. These thresholds apply per adult passenger entering Poland / the EU by bus (verified `2026-11-25`):
+Land-border coach rules differ sharply from air-travel allowances. These thresholds apply per adult passenger entering Poland / the EU by bus:
 
 | Category | Item / Substance | Allowed Land-Border Limit | Legal Basis & Key Exception |
 |---|---|---|---|
@@ -43,44 +65,38 @@ Detailed Ukrainian-language passenger breakdown: [EU Bus Customs Guide on GoBusi
 
 ---
 
-## Carrier Payment & No-Prepayment Statistics (D1 Snapshot)
+## Carrier Payment & No-Prepayment Statistics (D1 Snapshot: 2026-12-02)
 
-Many cross-border coach routes allow cash or card settlement at boarding rather than full online prepayment. Aggregation from GoBusia D1 `schedule_cells` (`2026-11-25`, `3,543` future scheduled trips across `18` active corridors):
+Many cross-border coach routes allow cash or card settlement at boarding rather than full online prepayment. Full-network aggregation from GoBusia D1 `schedule_cells` (`2026-12-02`, covering `1,833` future schedule cells across `132` active corridors, `60,299` scheduled options, and `19,899` earliest-trip JSON samples):
 
-| Payment Condition Code | Rule Summary | Future Trips (`2026-11-25`) | Share (%) |
+| Payment Condition Code | Rule Summary | Sampled Trips (`2026-12-02`) | Share (%) |
 |---|---|---|---|
-| `none` | **No prepayment required**; pay driver at boarding after confirmation | `2,097` | **59.2%** |
-| `deposit_3plus` | 1-ticket deposit **only for groups of 3+ passengers**; 1-2 pax pay at boarding | `1,129` | **31.9%** |
-| `full_online` | 100% online prepayment required at booking | `302` | **8.5%** |
-| `promo_special` | Special promotional prepayment terms | `15` | **0.4%** |
+| `none` | **No prepayment required**; pay driver at boarding after confirmation | `10,770` | **54.1%** |
+| `deposit_3plus` | 1-ticket (`4,883`) or 30% (`48`) deposit **only for groups of 3+ passengers** | `4,931` | **24.8%** |
+| `full_online` | 100% online prepayment required at booking | `3,443` | **17.3%** |
+| `partial_prepay_or_2plus` | Partial fixed/percentage prepayment or 2+ group deposit | `526` | **2.6%** |
+| `promo_special` | Carrier promotional discount fare terms | `229` | **1.2%** |
 
-For solo travelers and pairs (`1-2` passengers), **91.1%** of trips in the `2026-11-25` sample did not require full online prepayment upfront. In the earlier `2026-11-22` baseline snapshot (`683` trips across `60` routes), `53.6%` required no prepayment (`none`), `28.1%` used the `3+` group deposit rule, and `16.5%` required `100%` online payment (in the `1,735`-trip extended baseline, `61.4%` had `none`). Ticket prices are omitted intentionally because carrier fares change dynamically.
+For solo travelers and pairs (`1-2` passengers), **78.9%** (`15,701` of `19,899` sampled departures) in the `2026-12-02` full-network dataset did not require 100% online prepayment upfront (compared to `91.1%` in the `2026-11-25` 18-corridor subset of `3,543` trips, and `53.6%` `none` / `28.1%` `3+` in the `2026-11-22` 683-trip baseline). Ticket prices are omitted intentionally because carrier fares change dynamically.
 
 Payment condition reference: [How to Read Bus Payment Conditions on GoBusia](https://gobusia.com/blog/oplata-pry-posadtsi/).
 
 ---
 
-## Border Checkpoints (Poland - Ukraine & Moldova)
-
-All regular commercial coaches crossing from Ukraine to Poland operate under the electronic border queue (**eCherha**).
-
-| Checkpoint (UA / PL or MD) | Road Corridor | Regular Passenger Bus Status | Typical Buffer | Notes |
-|---|---|---|---|---|
-| **Shehyni - Medyka** | M11 / DK28 | Active | `2.5 - 6.0 hrs` | Coaches, cars, pedestrian lane |
-| **Krakovets - Korczowa** | M10 / A4 | Active | `2.0 - 5.0 hrs` | Direct Polish A4 motorway access |
-| **Rava-Ruska - Hrebenne** | M09 / DK17 | Active | `2.0 - 4.5 hrs` | Key Lviv-Lublin-Warsaw coach crossing |
-| **Ustyluh - Zosin** | N22 / DK74 | Active | `2.0 - 4.5 hrs` | Alternative Volyn route toward Lublin/Warsaw |
-| **Yahodyn - Dorohusk** | M07 / DK12 | **Suspended for regular buses** | N/A | Regular passenger bus traffic suspended since `2022-06-27` (`echerha.gov.ua` / `granica.gov.pl`) |
-| **Palanca - Maiaky-Udobne** | M15 | Active (UA-MD) | `1.0 - 2.5 hrs` | Fastest road link from Odesa to Chisinau Airport (RMO) |
-
----
-
-## Major Departure Hubs & Airport Transit Corridors
+## Major Departure Hubs, Dnipro December Alternatives & Canonical Corridors
 
 ### Kyiv (Ukraine)
 - **Central Bus Station (Avtovokzal "Tsentralnyi"):** Nauky Ave, 1/2 (Demiivska Metro).
 - **Bus Station "Kyiv" (AS-ZLV):** Symona Petliury St, 32 (adjacent to Kyiv Central Railway Station, platforms 3 and 9).
 - **Dachna Bus Station:** Beresteiskyi Ave, 142 (Zhytomyrska Metro, western exit).
+
+### Dnipro (Ukraine) - December 2026 Rail Cancellation Coach Alternatives
+With Ukrzaliznytsia canceling/shortening several Dnipro-west Ukraine train pairs from `2026-12-03`, `12-06`, `12-07`, and `12-08` ahead of the `2026-12-13` annual rail timetable change, GoBusia D1 (`2026-12-02`) tracks direct and connecting coach volumes from **Dnipro Central Bus Station** (128th TDF Brigade St, 10 / formerly Kurchatova St, 10) and **Central Railway Station forecourt**:
+- **Dnipro -> Warsaw (`dnipro-warsaw`):** avg `51.6` options/day (`10-77`/day), `66.3%` (`134/202` sampled) no prepayment.
+- **Dnipro -> Chisinau (`dnipro-chisinau`):** avg `27.2` options/day (`24-30`/day), `91.0%` (`142/156` sampled) no prepayment.
+- **Dnipro -> Krakow (`dnipro-krakow`):** avg `25.0` options/day (`19-35`/day), `53.2%` (`83/156` sampled) no prepayment.
+- **Dnipro -> Lublin (`dnipro-lublin`):** avg `11.5` options/day (`7-29`/day), `58.3%` (`67/115` sampled) no prepayment.
+- Ukrainian-language guide: [Cancelled Dnipro - Lviv Trains from Dec 3: Bus Options](https://gobusia.com/blog/skasovani-potiahy-dnipro-lviv-hruden-2026-avtobus/).
 
 ### Lviv (Ukraine)
 - **Lviv Central Bus Station:** Stryiska St, 109.
@@ -93,7 +109,7 @@ All regular commercial coaches crossing from Ukraine to Poland operate under the
 
 ### Canonical Corridor Schedules (No UTM)
 - [GoBusia Portal](https://gobusia.com/)
-- [Kyiv - Warsaw Bus Schedule](https://gobusia.com/kyiv-warsaw/) (`97-214` daily options in `2026-11-23..12-13` D1 snapshot; Tue avg `149.0`, Fri avg `203.0`)
+- [Kyiv - Warsaw Bus Schedule](https://gobusia.com/kyiv-warsaw/) (`121-208` daily options in `2026-11-30` D1 snapshot for `2026-12-01..22`; Tue avg `150.5`, Fri avg `175.0`; `77.0%` no prepayment)
 - [Warsaw - Kyiv Bus Schedule](https://gobusia.com/warsaw-kyiv/)
 - [Warsaw Chopin Airport (WAW) Buses](https://gobusia.com/avtobusy-z-aeroportu-shopena/)
 - [Chisinau - Kyiv Bus Schedule](https://gobusia.com/chisinau-kyiv/)
@@ -102,6 +118,6 @@ All regular commercial coaches crossing from Ukraine to Poland operate under the
 
 ## Attribution & Methodology
 
-Curated by the **GoBusia Dispatch & Research Team** (project lead Dmitry, ORCID `0009-0003-2421-7423`). Schedule figures come from direct `schedule_cells` database snapshots (`2026-11-22` and `2026-11-25`) and include both direct coaches and transfer itineraries. Legal limits come from official EUR-Lex, Polish KAS/GIF, and Ukrainian Customs texts.
+Curated by the **GoBusia Dispatch & Research Team** (project lead Dmitry, ORCID `0009-0003-2421-7423`). Schedule figures come from direct `schedule_cells` database snapshots (`2026-11-22`, `2026-11-25`, `2026-11-30`, and `2026-12-02`) and include both direct coaches and transfer itineraries. Legal limits come from official EUR-Lex, Polish KAS/GIF, EU EES, and Ukrainian Customs/DPSU texts.
 
 Pull requests with verified terminal coordinates or official checkpoint updates are welcome.

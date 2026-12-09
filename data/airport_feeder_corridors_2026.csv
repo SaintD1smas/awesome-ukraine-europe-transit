@@ -1,0 +1,6 @@
+snapshot_date,route_slug,airport_hub,window_days,avg_daily_options,min_daily,max_daily,sampled_trips,airport_boarding_or_dropoff_pct,transfer_required_pct,no_prepayment_none_pct,deposit_3plus_pct,full_online_pct,source_table
+2026-12-07,krakow-kharkiv,KRK (Krakow-Balice),14,33.4,26,40,168,66.1,100.0,45.2,32.7,22.0,"GoBusia D1 gobusia_prod_db.schedule_cells"
+2026-12-07,krakow-vinnytsia,KRK (Krakow-Balice),14,33.2,24,40,168,69.0,100.0,66.7,32.7,0.6,"GoBusia D1 gobusia_prod_db.schedule_cells"
+2026-12-07,krakow-dnipro,KRK (Krakow-Balice),14,31.1,20,38,168,67.3,100.0,65.5,31.0,3.6,"GoBusia D1 gobusia_prod_db.schedule_cells"
+2026-12-07,krakow-poltava,KRK (Krakow-Balice),14,26.2,23,28,168,72.0,100.0,47.6,35.7,16.7,"GoBusia D1 gobusia_prod_db.schedule_cells"
+2026-12-03,odesa-chisinau,RMO (Chisinau Airport),14,103.6,47,129,168,67.3,28.0,70.8,0.0,29.2,"GoBusia D1 gobusia_prod_db.schedule_cells"

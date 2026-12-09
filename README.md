@@ -7,7 +7,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2421--7423-green.svg)](https://orcid.org/0009-0003-2421-7423)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-02`, `v1.3.0`).
+With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-09`, `v1.4.0`).
 
 ## Open Data Files (CSV & JSON)
 
@@ -18,7 +18,8 @@ All tabular datasets are published under CC-BY-4.0 and mirrored on [Hugging Face
 | [`data/eu_ukraine_bus_customs_rules_2026.csv`](./data/eu_ukraine_bus_customs_rules_2026.csv) | Food, tobacco, vapes, alcohol, medications, cash, pets (C1-C4, C6) | EUR-Lex 2019/2122, 2019/2072, 576/2013; Polish KAS (`podatki.gov.pl`); GIF |
 | [`data/border_checkpoints_ua_pl_2026.csv`](./data/border_checkpoints_ua_pl_2026.csv) | Active & restricted UA-PL/UA-MD coach checkpoints (`2026-12-02`), Shehyni outbound suspension, eCherha rules | `echerha.gov.ua`, `granica.gov.pl`, `dpsu.gov.ua`, `customs.gov.ua` |
 | [`data/carrier_payment_conditions_2026.csv`](./data/carrier_payment_conditions_2026.csv) | Network-wide prepayment vs cash-at-boarding shares (`19,899` sampled trips across `132` routes, `2026-12-02` + Nov baselines) | GoBusia D1 `schedule_cells` snapshots |
-| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 border/rail notes & canonical references | Aggregated JSON export (`2026-12-02`) |
+| [`data/airport_feeder_corridors_2026.csv`](./data/airport_feeder_corridors_2026.csv) | Airport feeder bus metrics for Krakow-Balice (KRK) regional UA corridors (`672` sampled trips) & Odesa-Chisinau RMO (`168` sampled trips) | GoBusia D1 `schedule_cells` (`2026-12-03` & `2026-12-07`) |
+| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 border/rail/airport notes & canonical references | Aggregated JSON export (`2026-12-09`) |
 
 ---
 
@@ -112,6 +113,8 @@ With Ukrzaliznytsia canceling/shortening several Dnipro-west Ukraine train pairs
 - [Kyiv - Warsaw Bus Schedule](https://gobusia.com/kyiv-warsaw/) (`121-208` daily options in `2026-11-30` D1 snapshot for `2026-12-01..22`; Tue avg `150.5`, Fri avg `175.0`; `77.0%` no prepayment)
 - [Warsaw - Kyiv Bus Schedule](https://gobusia.com/warsaw-kyiv/)
 - [Warsaw Chopin Airport (WAW) Buses](https://gobusia.com/avtobusy-z-aeroportu-shopena/)
+- [Krakow-Balice Airport (KRK) Buses](https://gobusia.com/avtobusy-z-aeroportu-balice/) (`68.6%` airport boarding across `672` sampled trips to Kharkiv, Vinnytsia, Dnipro, Poltava; `100%` transfer in Lviv/Kyiv in `2026-12-07` D1 snapshot)
+- [Odesa - Chisinau Airport (RMO) Bus Schedule](https://gobusia.com/odesa-chisinau/) (`103.6` avg options/day, `70.8%` no prepayment, `67.3%` RMO airport drop-off in `2026-12-03` D1 snapshot)
 - [Chisinau - Kyiv Bus Schedule](https://gobusia.com/chisinau-kyiv/)
 
 ---

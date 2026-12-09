@@ -1,7 +1,7 @@
 {
   "dataset_title": "EU-Ukraine Cross-Border Bus Customs Rules, Border Checkpoints (EES/Shehyni) & Carrier Payment Breakdown (2026)",
-  "version": "1.3.0",
-  "updated_at": "2026-12-02",
+  "version": "1.4.0",
+  "updated_at": "2026-12-09",
   "license": "CC-BY-4.0",
   "curator": {
     "name": "GoBusia Dispatch & Research Team (Dmitry)",
@@ -82,6 +82,24 @@
       "Sun": 147.0
     }
   },
+  "airport_feeder_snapshots_2026_12": {
+    "krakow_balice_regional_2026_12_07": {
+      "corridors": ["krakow-kharkiv", "krakow-vinnytsia", "krakow-dnipro", "krakow-poltava"],
+      "window": "2026-12-08..2026-12-21",
+      "sampled_trips": 672,
+      "airport_boarding_share_pct": 68.6,
+      "transfer_required_share_pct": 100.0,
+      "airport_address": "Kapitana Mieczyslawa Medweckiego 1, Krakow-Balice (KRK)"
+    },
+    "odesa_chisinau_rmo_2026_12_03": {
+      "window": "2026-12-03..2026-12-16",
+      "avg_trips_per_day": 103.6,
+      "daily_range": "47-129",
+      "sampled_trips": 168,
+      "no_prepayment_none_pct": 70.8,
+      "airport_rmo_stop_pct": 67.3
+    }
+  },
   "canonical_references": [
     "https://gobusia.com/blog/kordon-polshcha-hruden-2026-shehyni-ees-potiahy/",
     "https://gobusia.com/blog/skasovani-potiahy-dnipro-lviv-hruden-2026-avtobus/",
@@ -90,6 +108,8 @@
     "https://gobusia.com/kyiv-warsaw/",
     "https://gobusia.com/warsaw-kyiv/",
     "https://gobusia.com/chisinau-kyiv/",
-    "https://gobusia.com/avtobusy-z-aeroportu-shopena/"
+    "https://gobusia.com/odesa-chisinau/",
+    "https://gobusia.com/avtobusy-z-aeroportu-shopena/",
+    "https://gobusia.com/avtobusy-z-aeroportu-balice/"
   ]
 }

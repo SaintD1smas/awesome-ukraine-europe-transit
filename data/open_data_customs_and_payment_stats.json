@@ -1,7 +1,7 @@
 {
   "dataset_title": "EU-Ukraine Cross-Border Bus Customs Rules, Border Checkpoints (EES/Shehyni) & Carrier Payment Breakdown (2026)",
-  "version": "1.4.0",
-  "updated_at": "2026-12-09",
+  "version": "1.5.0",
+  "updated_at": "2026-12-16",
   "license": "CC-BY-4.0",
   "curator": {
     "name": "GoBusia Dispatch & Research Team (Dmitry)",
@@ -84,7 +84,12 @@
   },
   "airport_feeder_snapshots_2026_12": {
     "krakow_balice_regional_2026_12_07": {
-      "corridors": ["krakow-kharkiv", "krakow-vinnytsia", "krakow-dnipro", "krakow-poltava"],
+      "corridors": [
+        "krakow-kharkiv",
+        "krakow-vinnytsia",
+        "krakow-dnipro",
+        "krakow-poltava"
+      ],
       "window": "2026-12-08..2026-12-21",
       "sampled_trips": 672,
       "airport_boarding_share_pct": 68.6,
@@ -111,5 +116,91 @@
     "https://gobusia.com/odesa-chisinau/",
     "https://gobusia.com/avtobusy-z-aeroportu-shopena/",
     "https://gobusia.com/avtobusy-z-aeroportu-balice/"
-  ]
+  ],
+  "holiday_schedule_volatility_2026_12_08": {
+    "window": "2026-12-09..2026-12-29",
+    "corridors_count": 8,
+    "corridors": {
+      "kyiv-warsaw": {
+        "avg": 149.3,
+        "min": 87,
+        "min_date": "2026-12-20",
+        "max": 189,
+        "max_date": "2026-12-23",
+        "ratio": 2.17,
+        "dec_25": 108,
+        "no_prepay_pct": 52.8
+      },
+      "lviv-katowice": {
+        "avg": 58.1,
+        "min": 43,
+        "min_date": "2026-12-15",
+        "max": 77,
+        "max_date": "2026-12-19",
+        "ratio": 1.79,
+        "dec_25": 56,
+        "no_prepay_pct": 55.0
+      },
+      "lviv-rzeszow": {
+        "avg": 63.4,
+        "min": 51,
+        "min_date": "2026-12-24",
+        "max": 74,
+        "max_date": "2026-12-19",
+        "ratio": 1.45,
+        "dec_25": 60,
+        "no_prepay_pct": 70.0
+      },
+      "rivne-lublin": {
+        "avg": 31.9,
+        "min": 23,
+        "min_date": "2026-12-13",
+        "max": 51,
+        "max_date": "2026-12-26",
+        "ratio": 2.22,
+        "dec_25": 40,
+        "no_prepay_pct": 50.8
+      },
+      "ternopil-krakow": {
+        "avg": 33.6,
+        "min": 21,
+        "min_date": "2026-12-14",
+        "max": 46,
+        "max_date": "2026-12-19",
+        "ratio": 2.19,
+        "dec_25": 42,
+        "no_prepay_pct": 62.5
+      },
+      "ternopil-warsaw": {
+        "avg": 34.8,
+        "min": 21,
+        "min_date": "2026-12-13",
+        "max": 44,
+        "max_date": "2026-12-22",
+        "ratio": 2.1,
+        "dec_25": 36,
+        "no_prepay_pct": 72.1
+      },
+      "zhytomyr-krakow": {
+        "avg": 38.1,
+        "min": 26,
+        "min_date": "2026-12-13",
+        "max": 48,
+        "max_date": "2026-12-19",
+        "ratio": 1.85,
+        "dec_25": 40,
+        "no_prepay_pct": 32.5
+      },
+      "zhytomyr-lublin": {
+        "avg": 28.9,
+        "min": 19,
+        "min_date": "2026-12-10",
+        "max": 42,
+        "max_date": "2026-12-25",
+        "ratio": 2.21,
+        "dec_25": 42,
+        "no_prepay_pct": 49.6
+      }
+    }
+  }
 }

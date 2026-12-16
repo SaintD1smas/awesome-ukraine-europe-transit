@@ -1,0 +1,9 @@
+snapshot_date,route_slug,days_window,days_count,avg_daily_options,min_options,min_date,max_options,max_date,volatility_ratio_max_min,dec_25_options,no_prepayment_share_pct,source_table
+2026-12-08,kyiv-warsaw,2026-12-09..2026-12-29,21,149.3,87,2026-12-20,189,2026-12-23,2.17,108,52.8,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,lviv-katowice,2026-12-09..2026-12-28,20,58.1,43,2026-12-15,77,2026-12-19,1.79,56,55.0,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,lviv-rzeszow,2026-12-09..2026-12-28,20,63.4,51,2026-12-24,74,2026-12-19,1.45,60,70.0,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,rivne-lublin,2026-12-09..2026-12-28,20,31.9,23,2026-12-13,51,2026-12-26,2.22,40,50.8,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,ternopil-krakow,2026-12-09..2026-12-28,20,33.6,21,2026-12-14,46,2026-12-19,2.19,42,62.5,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,ternopil-warsaw,2026-12-09..2026-12-28,20,34.8,21,2026-12-13,44,2026-12-22,2.1,36,72.1,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,zhytomyr-krakow,2026-12-09..2026-12-28,20,38.1,26,2026-12-13,48,2026-12-19,1.85,40,32.5,GoBusia D1 gobusia_prod_db.schedule_cells
+2026-12-08,zhytomyr-lublin,2026-12-09..2026-12-28,20,28.9,19,2026-12-10,42,2026-12-25,2.21,42,49.6,GoBusia D1 gobusia_prod_db.schedule_cells

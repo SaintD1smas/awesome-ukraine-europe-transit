@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saintd1smas.github.io/awesome-ukraine-europe-transit/sitemap.xml

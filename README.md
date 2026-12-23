@@ -7,7 +7,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2421--7423-green.svg)](https://orcid.org/0009-0003-2421-7423)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-16`, `v1.5.0`).
+With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-23`, `v1.6.0`).
 
 ## Open Data Files (CSV & JSON)
 
@@ -20,7 +20,8 @@ All tabular datasets are published under CC-BY-4.0 and mirrored on [Hugging Face
 | [`data/carrier_payment_conditions_2026.csv`](./data/carrier_payment_conditions_2026.csv) | Network-wide prepayment vs cash-at-boarding shares (`19,899` sampled trips across `132` routes, `2026-12-02` + Nov baselines) | GoBusia D1 `schedule_cells` snapshots |
 | [`data/airport_feeder_corridors_2026.csv`](./data/airport_feeder_corridors_2026.csv) | Airport feeder bus metrics for Krakow-Balice (KRK) regional UA corridors (`672` sampled trips) & Odesa-Chisinau RMO (`168` sampled trips) | GoBusia D1 `schedule_cells` (`2026-12-03` & `2026-12-07`) |
 | [`data/holiday_schedule_volatility_dec_2026.csv`](./data/holiday_schedule_volatility_dec_2026.csv) | December 2026 holiday schedule volatility across 8 non-pilot UA-PL corridors (`2026-12-09..29`, `1.45x` to `2.22x` daily swings) | GoBusia D1 `schedule_cells` (`2026-12-08`) |
-| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 border/rail/airport/holiday notes & canonical references | Aggregated JSON export (`2026-12-16`) |
+| [`data/new_year_2027_schedule_window.csv`](./data/new_year_2027_schedule_window.csv) | New Year's Eve (`2026-12-31`) trough vs Jan 2, 2027 peak across 8 non-pilot UA-PL corridors (`2026-12-23..2027-01-07`, `1.81x` to `19.0x` swings) | GoBusia D1 `schedule_cells` (`2026-12-22`) |
+| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 border/rail/airport/holiday/New Year notes & canonical references | Aggregated JSON export (`2026-12-23`) |
 
 ---
 
@@ -82,6 +83,23 @@ Many cross-border coach routes allow cash or card settlement at boarding rather 
 For solo travelers and pairs (`1-2` passengers), **78.9%** (`15,701` of `19,899` sampled departures) in the `2026-12-02` full-network dataset did not require 100% online prepayment upfront (compared to `91.1%` in the `2026-11-25` 18-corridor subset of `3,543` trips, and `53.6%` `none` / `28.1%` `3+` in the `2026-11-22` 683-trip baseline). Ticket prices are omitted intentionally because carrier fares change dynamically.
 
 Payment condition reference: [How to Read Bus Payment Conditions on GoBusia](https://gobusia.com/blog/oplata-pry-posadtsi/).
+
+---
+
+## New Year 2027 Schedule Window (Dec 23, 2026 - Jan 7, 2027, Snapshot: 2026-12-22)
+
+Across 8 non-pilot Ukraine - Poland corridors in the 16-day New Year window (`2026-12-23..2027-01-07`), **7 of 8 corridors** hit their lowest departure count on **New Year's Eve (`2026-12-31`)**, while **6 of 8** peak on **January 2, 2027** (`data/new_year_2027_schedule_window.csv`):
+
+| Corridor | 16-Day Avg/Day | Dec 25 | Dec 31 (NYE) | Jan 1 | Jan 2 | Peak/Min Ratio | No-Prepay Share |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **Kyiv - Warsaw** | `145.4` | `162` | `91` (min) | `143` | `179` (max) | `1.97x` | `42.5%` |
+| **Lviv - Rzeszow** | `57.9` | `61` | `42` | `45` | `64` (`70` Jan 3) | `2.00x` | `31.2%` |
+| **Lviv - Katowice** | `51.7` | `53` | `30` (min) | `35` | `63` (max) | `2.10x` | `62.5%` |
+| **Ternopil - Warsaw** | `34.9` | `32` | `15` (min) | `33` | `39` (`46` Dec 26) | `3.07x` | `42.7%` |
+| **Zhytomyr - Krakow** | `33.9` | `35` | `13` (min) | `34` | `41` (max) | `3.15x` | `26.0%` |
+| **Ternopil - Krakow** | `31.7` | `33` | `21` (min) | `28` | `38` (max) | `1.81x` | `51.0%` |
+| **Rivne - Lublin** | `28.6` | `33` | `3` (min) | `26` | `44` (max) | `14.67x` | `35.5%` |
+| **Zhytomyr - Lublin** | `25.2` | `36` | `2` (min) | `28` | `38` (max) | `19.00x` | `33.5%` |
 
 ---
 

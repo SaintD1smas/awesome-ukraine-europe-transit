@@ -1,7 +1,7 @@
 {
   "dataset_title": "EU-Ukraine Cross-Border Bus Customs Rules, Border Checkpoints (EES/Shehyni) & Carrier Payment Breakdown (2026)",
-  "version": "1.5.0",
-  "updated_at": "2026-12-16",
+  "version": "1.6.0",
+  "updated_at": "2026-12-23",
   "license": "CC-BY-4.0",
   "curator": {
     "name": "GoBusia Dispatch & Research Team (Dmitry)",
@@ -200,6 +200,127 @@
         "ratio": 2.21,
         "dec_25": 42,
         "no_prepay_pct": 49.6
+      }
+    }
+  },
+  "new_year_2027_schedule_window_2026_12_22": {
+    "snapshot_date": "2026-12-22",
+    "window": "2026-12-23..2027-01-07",
+    "days_count": 16,
+    "corridors_count": 8,
+    "key_finding": "7 of 8 non-pilot UA-PL corridors hit their 16-day minimum on New Year's Eve (2026-12-31) and 6 of 8 peak on Jan 2, 2027, with swings ranging from 1.81x (ternopil-krakow) to 19.0x (zhytomyr-lublin).",
+    "corridors": {
+      "kyiv-warsaw": {
+        "avg_trips_per_day": 145.4,
+        "min_trips": 91,
+        "min_date": "2026-12-31",
+        "max_trips": 179,
+        "max_date": "2027-01-02",
+        "max_to_min_ratio": 1.97,
+        "dec_25": 162,
+        "dec_31": 91,
+        "jan_01": 143,
+        "jan_02": 179,
+        "jan_03": 136,
+        "no_prepayment_share_pct": 42.5
+      },
+      "lviv-rzeszow": {
+        "avg_trips_per_day": 57.9,
+        "min_trips": 35,
+        "min_date": "2026-12-24",
+        "max_trips": 70,
+        "max_date": "2027-01-03",
+        "max_to_min_ratio": 2.0,
+        "dec_25": 61,
+        "dec_31": 42,
+        "jan_01": 45,
+        "jan_02": 64,
+        "jan_03": 70,
+        "no_prepayment_share_pct": 31.2
+      },
+      "lviv-katowice": {
+        "avg_trips_per_day": 51.7,
+        "min_trips": 30,
+        "min_date": "2026-12-31",
+        "max_trips": 63,
+        "max_date": "2027-01-02",
+        "max_to_min_ratio": 2.1,
+        "dec_25": 53,
+        "dec_31": 30,
+        "jan_01": 35,
+        "jan_02": 63,
+        "jan_03": 60,
+        "no_prepayment_share_pct": 62.5
+      },
+      "ternopil-warsaw": {
+        "avg_trips_per_day": 34.9,
+        "min_trips": 15,
+        "min_date": "2026-12-31",
+        "max_trips": 46,
+        "max_date": "2026-12-26",
+        "max_to_min_ratio": 3.07,
+        "dec_25": 32,
+        "dec_31": 15,
+        "jan_01": 33,
+        "jan_02": 39,
+        "jan_03": 40,
+        "no_prepayment_share_pct": 42.7
+      },
+      "zhytomyr-krakow": {
+        "avg_trips_per_day": 33.9,
+        "min_trips": 13,
+        "min_date": "2026-12-31",
+        "max_trips": 41,
+        "max_date": "2027-01-02",
+        "max_to_min_ratio": 3.15,
+        "dec_25": 35,
+        "dec_31": 13,
+        "jan_01": 34,
+        "jan_02": 41,
+        "jan_03": 34,
+        "no_prepayment_share_pct": 26.0
+      },
+      "ternopil-krakow": {
+        "avg_trips_per_day": 31.7,
+        "min_trips": 21,
+        "min_date": "2026-12-31",
+        "max_trips": 38,
+        "max_date": "2027-01-02",
+        "max_to_min_ratio": 1.81,
+        "dec_25": 33,
+        "dec_31": 21,
+        "jan_01": 28,
+        "jan_02": 38,
+        "jan_03": 33,
+        "no_prepayment_share_pct": 51.0
+      },
+      "rivne-lublin": {
+        "avg_trips_per_day": 28.6,
+        "min_trips": 3,
+        "min_date": "2026-12-31",
+        "max_trips": 44,
+        "max_date": "2027-01-02",
+        "max_to_min_ratio": 14.67,
+        "dec_25": 33,
+        "dec_31": 3,
+        "jan_01": 26,
+        "jan_02": 44,
+        "jan_03": 31,
+        "no_prepayment_share_pct": 35.5
+      },
+      "zhytomyr-lublin": {
+        "avg_trips_per_day": 25.2,
+        "min_trips": 2,
+        "min_date": "2026-12-31",
+        "max_trips": 38,
+        "max_date": "2027-01-02",
+        "max_to_min_ratio": 19.0,
+        "dec_25": 36,
+        "dec_31": 2,
+        "jan_01": 28,
+        "jan_02": 38,
+        "jan_03": 26,
+        "no_prepayment_share_pct": 33.5
       }
     }
   }

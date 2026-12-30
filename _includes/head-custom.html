@@ -1,16 +1,17 @@
+<meta name="description" content="Open CC-BY-4.0 dataset of Ukraine-EU bus customs rules, border checkpoints (Shehyni outbound suspension, EU EES biometrics), carrier no-prepayment rates (19,899 trips), and Dec 2026 - Jan 2027 holiday schedule volatility.">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Dataset",
-      "name": "Ukraine-Europe Cross-Border Bus Customs Rules, Border Checkpoints (EES/Shehyni) & Carrier Payment Open Dataset (2026)",
-      "description": "Structured open dataset covering EU/Poland land-border customs limits, UA-PL passenger coach checkpoints under eCherha (including Shehyni outbound bus suspension until Nov 2027 and EU EES biometrics), and empirical carrier prepayment conditions from 19,899 sampled scheduled trips across 132 active routes.",
+      "name": "Ukraine-Europe Cross-Border Bus Customs Rules, Border Checkpoints (EES/Shehyni), Carrier Payment & 2027 Schedule Open Dataset",
+      "description": "Structured open dataset covering EU/Poland land-border customs limits, UA-PL passenger coach checkpoints under eCherha (including Shehyni outbound bus suspension until Nov 2027 and EU EES biometrics), empirical carrier prepayment conditions from 19,899 sampled scheduled trips across 132 active routes, airport feeder corridors (KRK/RMO), and Dec 2026 - Jan 2027 holiday schedule volatility.",
       "url": "https://saintd1smas.github.io/awesome-ukraine-europe-transit/",
       "identifier": "https://doi.org/10.5281/zenodo.23700757",
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "version": "1.3.0",
-      "dateModified": "2026-12-02",
+      "version": "1.7.0",
+      "dateModified": "2026-12-30",
       "inLanguage": "en",
       "creator": {
         "@type": "Organization",
@@ -38,6 +39,26 @@
           "@type": "DataDownload",
           "encodingFormat": "text/csv",
           "contentUrl": "https://saintd1smas.github.io/awesome-ukraine-europe-transit/data/carrier_payment_conditions_2026.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://saintd1smas.github.io/awesome-ukraine-europe-transit/data/airport_feeder_corridors_2026.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://saintd1smas.github.io/awesome-ukraine-europe-transit/data/holiday_schedule_volatility_dec_2026.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://saintd1smas.github.io/awesome-ukraine-europe-transit/data/new_year_2027_schedule_window.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://saintd1smas.github.io/awesome-ukraine-europe-transit/data/january_2027_corridor_baseline.csv"
         },
         {
           "@type": "DataDownload",
@@ -71,6 +92,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Per State Border Guard Service of Ukraine (DPSU) and eCherha notices, regular outbound buses from Ukraine to Poland through Shehyni-Medyka have been suspended since 2026-09-20 until approximately November 2027 due to Polish bus-lane reconstruction (inbound PL-to-UA buses still cross normally), and Yahodyn-Dorohusk has been closed to regular buses since 2022-06-27. Active outbound UA-to-PL coach crossings are Krakovets-Korczowa, Rava-Ruska-Hrebenne, Ustyluh-Zosin, Smilnytsia-Kroscienko, and Nyzhankovychi-Malhowice. First-time EU entrants also undergo EES biometric registration (face photo and 4 fingerprints, active since 2026-04-10)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Ukraine-Poland bus schedules change on New Year's Eve and early January 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In GoBusia's 2026-12-29 snapshot across 8 non-pilot Ukraine-Poland corridors (2026-12-30 to 2027-01-14), all 8 corridors hit their minimum departure count on New Year's Eve (Dec 31): Kyiv-Warsaw drops to 61 daily options (vs 179 on Jan 8, 2.93x swing), Lviv-Rzeszow to 18 (vs 70 on Jan 10, 3.89x), and Rivne-Lublin to 2 (vs 42 on Jan 9, 21.0x). No-prepayment availability on Kyiv-Warsaw also compressed to 22.6% right before NYE, while schedules stabilize from Jan 5 onward (Kyiv-Warsaw avg 156.1/day)."
           }
         }
       ]

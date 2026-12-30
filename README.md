@@ -7,7 +7,7 @@
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--2421--7423-green.svg)](https://orcid.org/0009-0003-2421-7423)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-23`, `v1.6.0`).
+With Ukrainian civil airspace closed, international motor coaches and passenger rail carry all scheduled cross-border passenger traffic between Ukraine and the European Union. This directory maintains verified station addresses, checkpoint operational statuses, legal customs thresholds, and empirical carrier payment breakdowns as open CSV and JSON datasets (updated `2026-12-30`, `v1.7.0`).
 
 ## Open Data Files (CSV & JSON)
 
@@ -21,7 +21,8 @@ All tabular datasets are published under CC-BY-4.0 and mirrored on [Hugging Face
 | [`data/airport_feeder_corridors_2026.csv`](./data/airport_feeder_corridors_2026.csv) | Airport feeder bus metrics for Krakow-Balice (KRK) regional UA corridors (`672` sampled trips) & Odesa-Chisinau RMO (`168` sampled trips) | GoBusia D1 `schedule_cells` (`2026-12-03` & `2026-12-07`) |
 | [`data/holiday_schedule_volatility_dec_2026.csv`](./data/holiday_schedule_volatility_dec_2026.csv) | December 2026 holiday schedule volatility across 8 non-pilot UA-PL corridors (`2026-12-09..29`, `1.45x` to `2.22x` daily swings) | GoBusia D1 `schedule_cells` (`2026-12-08`) |
 | [`data/new_year_2027_schedule_window.csv`](./data/new_year_2027_schedule_window.csv) | New Year's Eve (`2026-12-31`) trough vs Jan 2, 2027 peak across 8 non-pilot UA-PL corridors (`2026-12-23..2027-01-07`, `1.81x` to `19.0x` swings) | GoBusia D1 `schedule_cells` (`2026-12-22`) |
-| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 border/rail/airport/holiday/New Year notes & canonical references | Aggregated JSON export (`2026-12-23`) |
+| [`data/january_2027_corridor_baseline.csv`](./data/january_2027_corridor_baseline.csv) | Early January 2027 post-holiday stabilization & last-minute Dec 31 contraction across 8 non-pilot UA-PL corridors (`2026-12-30..2027-01-14`, `2.93x` to `21.0x` swings) | GoBusia D1 `schedule_cells` (`2026-12-29`) |
+| [`data/open_data_customs_and_payment_stats.json`](./data/open_data_customs_and_payment_stats.json) | Machine-readable summary metrics, December 2026 - January 2027 border/rail/airport/holiday notes & canonical references | Aggregated JSON export (`2026-12-30`) |
 
 ---
 
@@ -100,6 +101,10 @@ Across 8 non-pilot Ukraine - Poland corridors in the 16-day New Year window (`20
 | **Ternopil - Krakow** | `31.7` | `33` | `21` (min) | `28` | `38` (max) | `1.81x` | `51.0%` |
 | **Rivne - Lublin** | `28.6` | `33` | `3` (min) | `26` | `44` (max) | `14.67x` | `35.5%` |
 | **Zhytomyr - Lublin** | `25.2` | `36` | `2` (min) | `28` | `38` (max) | `19.00x` | `33.5%` |
+
+### Early January 2027 Post-Holiday Stabilization (Snapshot: 2026-12-29)
+
+A follow-up snapshot taken 48 hours before New Year's Eve (`2026-12-29`, covering `2026-12-30..2027-01-14`, `data/january_2027_corridor_baseline.csv`) shows **8 of 8 corridors** hitting their minimum on Dec 31 (`kyiv-warsaw` contracted further from `91` to `61` trips; `lviv-rzeszow` `42` -> `18`; `rivne-lublin` `3` -> `2`, a **`21.0x`** swing against Jan 9's `42` trips). On `kyiv-warsaw`, last-minute peak demand also compressed no-prepayment availability from `77.0%` (Nov 30) and `42.5%` (Dec 22) down to **`22.6%`** (Dec 29), while `lviv-katowice` held steady at **`62.2%`**. From Jan 5 onward, daily volumes stabilize (`kyiv-warsaw` `156.1`/day, `lviv-rzeszow` `66.1`/day, `lviv-katowice` `59.6`/day).
 
 ---
 

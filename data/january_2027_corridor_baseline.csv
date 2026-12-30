@@ -1,0 +1,9 @@
+corridor_slug,corridor_name,snapshot_date,window_start,window_end,days_count,avg_trips_per_day,post_holiday_avg_jan05_14,min_trips,min_date,max_trips,max_date,max_to_min_ratio,dec_31_trips,jan_02_trips,jan_07_trips,no_prepayment_share_pct,carriers_sampled
+kyiv-warsaw,Kyiv - Warsaw,2026-12-29,2026-12-30,2027-01-14,16,147.7,156.1,61,2026-12-31,179,2027-01-08,2.93,61,161,170,22.6,10
+lviv-rzeszow,Lviv - Rzeszow,2026-12-29,2026-12-30,2027-01-11,13,59.1,66.1,18,2026-12-31,70,2027-01-10,3.89,18,64,62,35.3,9
+lviv-katowice,Lviv - Katowice,2026-12-29,2026-12-30,2027-01-11,13,53.3,59.6,18,2026-12-31,65,2027-01-08,3.61,18,55,63,62.2,22
+ternopil-warsaw,Ternopil - Warsaw,2026-12-29,2026-12-30,2027-01-11,13,33.5,36.6,13,2026-12-31,42,2027-01-09,3.23,13,33,38,52.8,11
+zhytomyr-krakow,Zhytomyr - Krakow,2026-12-29,2026-12-30,2027-01-11,13,33.3,36.6,10,2026-12-31,41,2027-01-09,4.1,10,35,38,25.3,16
+ternopil-krakow,Ternopil - Krakow,2026-12-29,2026-12-30,2027-01-11,13,31.1,35.6,12,2026-12-31,39,2027-01-07,3.25,12,29,39,45.5,23
+rivne-lublin,Rivne - Lublin,2026-12-29,2026-12-30,2027-01-11,13,28.4,32.1,2,2026-12-31,42,2027-01-09,21.0,2,32,37,37.1,17
+zhytomyr-lublin,Zhytomyr - Lublin,2026-12-29,2026-12-30,2027-01-11,13,25.2,28.6,2,2026-12-31,38,2027-01-08,19.0,2,27,32,34.2,17
